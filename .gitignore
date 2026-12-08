@@ -7,7 +7,7 @@ __pycache__/
 # Environment variables and secrets
 .env
 .env.*
-!.env.example
+!.env.sample
 
 # IDE and OS
 .idea/
