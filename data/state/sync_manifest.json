@@ -1,0 +1,125 @@
+{
+  "last_synced_at": "2026-12-08T12:37:20.529017+00:00",
+  "articles": {
+    "52350277262483": {
+      "filename": "article-52350277262483-connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
+      "sha256": "0e2a224f09941ad8da76c70ed4184e537c4a82a919187ad3fa422594778db7ef"
+    },
+    "52412502456083": {
+      "filename": "article-52412502456083-connect-google-meet-hardware-to-optisigns-digital-signage.md",
+      "sha256": "5c3af662bb025516fd7daeb74e39930e4e2e6dc392ac94befc5216d7fe640c76"
+    },
+    "52523606879251": {
+      "filename": "article-52523606879251-optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
+      "sha256": "2a743d92b6c3a6be02c9dac97fb079383c6ada1d3ef90eb067449082d03022a6"
+    },
+    "53028011485715": {
+      "filename": "article-53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns.md",
+      "sha256": "9a8bde1197abea911e294b97460aee75144158d0677ca2926883bd6d5bd741f4"
+    },
+    "53095698149011": {
+      "filename": "article-53095698149011-using-the-japan-earthquake-app.md",
+      "sha256": "fafe6cb77f4c997941c31ab894ec06c15ec5f10001959ac365a4799bb473debc"
+    },
+    "53216900345875": {
+      "filename": "article-53216900345875-what-access-does-optisigns-have-to-my-account-and-devices.md",
+      "sha256": "ec8441e350e1d085c145d50e72a9cbf815bea1bf8a4770860d815b8b5ecde4d0"
+    },
+    "53293393593491": {
+      "filename": "article-53293393593491-refer-earn-optisigns-referral-program.md",
+      "sha256": "f651f349758d7e3cd21ba57a5a019e9dd2ed30cb8e4e3be838390526521f07a2"
+    },
+    "53497007807251": {
+      "filename": "article-53497007807251-device-management-and-mass-provisioning.md",
+      "sha256": "a2b543e2b8eda913edaaf8baf910f77bbfaceb0ac18e6e51836576d60adb1b3e"
+    },
+    "53952018650515": {
+      "filename": "article-53952018650515-how-to-display-databricks-dashboards-on-optisigns.md",
+      "sha256": "70adb174f6b77409f2635b271f5e4a3e7e5669dfde5488cca7722c141190a61d"
+    },
+    "54095075680275": {
+      "filename": "article-54095075680275-optidev-add-on-free-trial-and-pricing.md",
+      "sha256": "b4f6365a3ed63bdc7e142dc4226eb385c560472946346020e84d8d916572b980"
+    },
+    "55416185869331": {
+      "filename": "article-55416185869331-broadcast-send-scheduled-snapshots-of-your-dashboards.md",
+      "sha256": "25e77fd66834b9e86cc38524a62df1512523de4685ebb1e5cb79cfb068173b6b"
+    },
+    "55416186918163": {
+      "filename": "article-55416186918163-how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
+      "sha256": "2e89258ac1718f669a5b2dc230ab5a185e30d253b39c3d7f2f54c2c07085b124"
+    },
+    "55447693635731": {
+      "filename": "article-55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
+      "sha256": "535ac7f6aa9fccc9a2906316c3c401108106167624eaddb4696e214ddf345edc"
+    },
+    "55450681344915": {
+      "filename": "article-55450681344915-connect-sharepoint-news-to-optisigns-digital-signage.md",
+      "sha256": "835431a70b7d2046cc6f9d00d6eb5dcf7864d4e31e965f1e7827ad2e2a3dfa58"
+    },
+    "55640830295187": {
+      "filename": "article-55640830295187-using-the-japan-transit-app.md",
+      "sha256": "c2728008409b04388049c54494ddebd4de21d707bbedb14ed97b10581958dee9"
+    },
+    "55669121864979": {
+      "filename": "article-55669121864979-using-the-flight-schedule-app.md",
+      "sha256": "37335b58dd7049c008ef403d8666b4285ccac4840bb54168de288b276a4e95b2"
+    },
+    "55709616003219": {
+      "filename": "article-55709616003219-using-the-x-social-app-add-on.md",
+      "sha256": "42ba50034721ecfcb8a6f384b4766f1a808427a001db6696732f2dba1e2c73d7"
+    },
+    "55719322614803": {
+      "filename": "article-55719322614803-inbound-webhook-datasources-in-designer.md",
+      "sha256": "9da90a888afed2423b7bd98f51778ec17161b2adca27c30143a3e5ed957b3088"
+    },
+    "55895814798739": {
+      "filename": "article-55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
+      "sha256": "4b9898e62cb559ddc5b83ec60a28bf796d6bcf493551ee240cc761b4bcdd7d31"
+    },
+    "55906396437523": {
+      "filename": "article-55906396437523-how-to-use-the-weather-radar-app.md",
+      "sha256": "5e0ca0eb97679fe15274ad574675deb46e330c21be09bf102d8933b0d993deea"
+    },
+    "56493703696659": {
+      "filename": "article-56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
+      "sha256": "7e9d712000310d392317a3e6e1d9a9da3b5970b47675b37abde273102739f755"
+    },
+    "56498363329683": {
+      "filename": "article-56498363329683-how-to-use-the-air-quality-index-app.md",
+      "sha256": "fd3fad192f9be88291ab0e05f9a436b98ee269e3723b3a22bc96a7350159aed2"
+    },
+    "56498391179667": {
+      "filename": "article-56498391179667-how-to-use-the-eventbrite-events-app.md",
+      "sha256": "7d771d420fef3816397d93f1472a55447981e2d45902245419914f579790239b"
+    },
+    "56987330525587": {
+      "filename": "article-56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
+      "sha256": "eb6fae6aa094e08ea9f5d0bce913fa47c7182a6b7390dc91ebd2787521afc3c1"
+    },
+    "57645638683411": {
+      "filename": "article-57645638683411-the-new-designer-complete-feature-guide.md",
+      "sha256": "9f37a199e9a92a5196b6b33043d3a80e56979e35521005b82fe5b35bd6c58308"
+    },
+    "57688527779219": {
+      "filename": "article-57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
+      "sha256": "2d17c6b11af25c794fcd1a5f5a904efa3780eac894a593f961a1a5cce9d13414"
+    },
+    "57730354923923": {
+      "filename": "article-57730354923923-billing-purchase-orders-invoices-and-tax-exemption.md",
+      "sha256": "be81cbbbef3e3ad7ed66114134d70862bfccea43d542c91f1b67846423e70dc5"
+    },
+    "57946980891027": {
+      "filename": "article-57946980891027-optisigns-meeting-viewer-for-zoom.md",
+      "sha256": "76282dd337ce4e488aec8b110e7574b636be3e4de3a466ec8e11e912de9848c3"
+    },
+    "58092679349907": {
+      "filename": "article-58092679349907-how-to-use-the-25live-app.md",
+      "sha256": "eb3877aa8a7f770998b34ab3f4acfbd613d33bef0bef774bcb6b44f925177bba"
+    },
+    "58353855836307": {
+      "filename": "article-58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+      "sha256": "3ee3a84751d8daaf9b02672a5694a61159be1eddf9ed491075bf6f9b808ee4ac"
+    }
+  }
+}

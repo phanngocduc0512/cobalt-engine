@@ -1,0 +1,24 @@
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime logs
+logs/
+
+# Local databases and temporary data
+data/chroma_db/
+data/test/
+data/state/articles.json
+data/state/*.lock

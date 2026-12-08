@@ -1,0 +1,9 @@
+venv/
+.idea/
+.git/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+logs/*
+data/chroma_db/
