@@ -27,7 +27,17 @@ LOCK_FILE = STATE_DIR / "daily_sync.lock"
 LOG_DIR = BASE_DIR / "logs"
 LOG_FILE = LOG_DIR / "daily_sync.log"
 
-ARTICLE_LIMIT = 30
+ARTICLE_LIMIT = 100
+
+# Articles always included, even when outside the first ARTICLE_LIMIT.
+EXTRA_ARTICLE_IDS = [
+    360051014713,    # How to Use YouTube with OptiSigns
+    360060202914,    # How to use YouTube Channel with OptiSigns
+    360059386254,    # How to Use the YouTube Playlist App with OptiSigns
+    1500002131621,   # How to use YouTube Live with OptiSigns
+    360060284174,    # How to use YouTube Live Schedule with OptiSigns
+    360051014773,    # Show YouTube video's subtitle/closed caption
+]
 UPLOAD_DELAY = 2
 
 
@@ -226,7 +236,10 @@ class DailySync:
     def fetch_and_convert(self):
         logging.info("Starting Zendesk scraping...")
 
-        articles = self.scraper.run(limit=ARTICLE_LIMIT)
+        articles = self.scraper.run(
+            limit=ARTICLE_LIMIT,
+            extra_ids=EXTRA_ARTICLE_IDS
+        )
 
         if not articles:
             raise RuntimeError(
@@ -322,6 +335,13 @@ class DailySync:
 
         return current_articles, changes
 
+    def get_remote_index(self):
+        """
+        Snapshot of documents in the Gemini store, keyed by filename.
+        """
+
+        return self.gemini_manager.index_documents_by_display_name()
+
     # =====================================================
     # 8. PROCESS ADDED
     # =====================================================
@@ -339,6 +359,9 @@ class DailySync:
         if not added_articles:
             logging.info("No new articles to upload.")
             return
+
+        # One list call for the whole batch.
+        remote_index = self.get_remote_index()
 
         logging.info(
             "Processing %s new articles...",
@@ -359,11 +382,7 @@ class DailySync:
                 )
 
                 # Check whether the document already exists.
-                existing_documents = (
-                    self.gemini_manager.find_documents_by_display_name(
-                        filename
-                    )
-                )
+                existing_documents = remote_index.get(filename, [])
 
                 if existing_documents:
                     logging.warning(
@@ -418,6 +437,9 @@ class DailySync:
             logging.info("No updated articles to process.")
             return
 
+        # One list call for the whole batch.
+        remote_index = self.get_remote_index()
+
         logging.info(
             "Processing %s updated articles...",
             len(updated_articles)
@@ -436,42 +458,31 @@ class DailySync:
                     filename
                 )
 
-                # Step 1: Get existing Gemini documents.
-                old_documents = (
-                    self.gemini_manager.find_documents_by_display_name(
-                        filename
-                    )
-                )
-
-                old_document_ids = {
-                    document.name
-                    for document in old_documents
-                }
+                # Step 1: Existing Gemini documents (from the snapshot).
+                old_documents = remote_index.get(filename, [])
 
                 # Step 2: Upload the new version.
-                result = self.gemini_manager.upload_single_file(
+                new_document_name = self.gemini_manager.upload_document(
                     file_path
                 )
 
-                if result is not True:
-                    raise RuntimeError(
-                        f"Gemini upload did not complete: {filename}"
+                # Step 3: Make sure the new document was created.
+                if not new_document_name:
+                    # Gemini did not report the name: fall back to listing.
+                    old_names = {document.name for document in old_documents}
+                    new_document_name = next(
+                        (
+                            document.name
+                            for document in
+                            self.gemini_manager.find_documents_by_display_name(
+                                filename
+                            )
+                            if document.name not in old_names
+                        ),
+                        None
                     )
 
-                # Step 3: Find the newly uploaded document.
-                current_documents = (
-                    self.gemini_manager.find_documents_by_display_name(
-                        filename
-                    )
-                )
-
-                new_documents = [
-                    document
-                    for document in current_documents
-                    if document.name not in old_document_ids
-                ]
-
-                if not new_documents:
+                if not new_document_name:
                     raise RuntimeError(
                         f"Cannot identify new Gemini document: {filename}"
                     )

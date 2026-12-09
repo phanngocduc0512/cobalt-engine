@@ -21,5 +21,9 @@ COPY main.py .
 # Create log directory
 RUN mkdir -p logs
 
-# Run daily synchronization
-CMD ["python", "main.py"]
+ENV TZ=Asia/Ho_Chi_Minh
+EXPOSE 8000
+
+# Web UI + in-process daily sync scheduler (09:00).
+# One-off sync: docker run ... python main.py
+CMD ["uvicorn", "src.web.app:app", "--host", "0.0.0.0", "--port", "8000"]

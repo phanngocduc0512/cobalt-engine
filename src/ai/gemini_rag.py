@@ -1,5 +1,6 @@
 
 import os
+import re
 import time
 from pathlib import Path
 
@@ -14,6 +15,7 @@ from google.genai import errors, types
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 ENV_PATH = BASE_DIR / ".env"
+MARKDOWN_DIR = BASE_DIR / "data" / "markdown"
 
 STORE_NAME_ENV = "GEMINI_FILE_SEARCH_STORE_NAME"
 
@@ -133,6 +135,100 @@ class GeminiRAGService:
                 time.sleep(delay)
 
         return None
+
+    # =====================================================
+    # STRUCTURED ANSWER (for API / web UI)
+    # =====================================================
+
+    @staticmethod
+    def resolve_source(title, uri):
+        """
+        Gemini only returns the uploaded filename. Read the article
+        title and source_url from that Markdown file's front matter.
+        """
+
+        source = {"title": title, "url": uri}
+
+        if uri or not title:
+            return source
+
+        # Path(...).name blocks path traversal.
+        path = MARKDOWN_DIR / Path(title).name
+
+        try:
+            head = path.read_text(encoding="utf-8")[:2000]
+        except OSError:
+            return source
+
+        url = re.search(r"^\s*source_url:\s*(\S+)", head, re.M)
+        name = re.search(r'^\s*title:\s*"(.*)"\s*$', head, re.M)
+
+        if url and url.group(1).startswith("http"):
+            source["url"] = url.group(1)
+
+        if name:
+            source["title"] = name.group(1).replace('\\"', '"')
+
+        return source
+
+    @staticmethod
+    def extract_sources(response, limit: int = 3):
+        """
+        Return up to `limit` unique grounding sources
+        as a list of {"title", "url"} dictionaries.
+        """
+
+        sources = []
+        seen = set()
+
+        candidates = (response.candidates or []) if response else []
+
+        if not candidates or not candidates[0].grounding_metadata:
+            return sources
+
+        chunks = candidates[0].grounding_metadata.grounding_chunks or []
+
+        for chunk in chunks:
+            context = getattr(chunk, "retrieved_context", None)
+
+            if not context:
+                continue
+
+            title = getattr(context, "title", None)
+            uri = getattr(context, "uri", None)
+            key = uri or title
+
+            if not key or key in seen:
+                continue
+
+            seen.add(key)
+            sources.append(
+                GeminiRAGService.resolve_source(title, uri)
+            )
+
+            if len(sources) >= limit:
+                break
+
+        return sources
+
+    def answer(self, question: str):
+        """
+        Ask a question and return {"answer": str, "sources": list}.
+        """
+
+        response = self.ask(question)
+
+        if not response or not response.text:
+            return {
+                "answer": "Sorry, I could not generate an answer. "
+                          "Please try again.",
+                "sources": []
+            }
+
+        return {
+            "answer": response.text,
+            "sources": self.extract_sources(response)
+        }
 
     # =====================================================
     # DISPLAY RESPONSE

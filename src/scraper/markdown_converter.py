@@ -5,17 +5,15 @@ import re
 from pathlib import Path
 from markdownify import markdownify
 
+BASE_DIR = Path(__file__).resolve().parents[2]
+
 
 class MarkdownConverter:
 
     def __init__(self):
-        self.input_path = Path(
-            "data/state/articles.json"
-        )
+        self.input_path = BASE_DIR / "data" / "state" / "articles.json"
 
-        self.output_dir = Path(
-            "data/markdown"
-        )
+        self.output_dir = BASE_DIR / "data" / "markdown"
 
     def load_articles(self):
         """
@@ -75,18 +73,17 @@ class MarkdownConverter:
         title = article.get("title", "Untitled")
         safe_title = title.replace('"', '\\"')
 
-        document = f"""---
-    id: {article.get('id')}
-    title: "{safe_title}"
-    source_url: {article.get('html_url')}
-    updated_at: {article.get('updated_at')}
-    section_id: {article.get('section_id')}
-    ---
-
-    # {title}
-
-    {content}
-    """
+        document = (
+            "---\n"
+            f"id: {article.get('id')}\n"
+            f'title: "{safe_title}"\n'
+            f"source_url: {article.get('html_url')}\n"
+            f"updated_at: {article.get('updated_at')}\n"
+            f"section_id: {article.get('section_id')}\n"
+            "---\n\n"
+            f"# {title}\n\n"
+            f"{content}\n"
+        )
 
         return document
 

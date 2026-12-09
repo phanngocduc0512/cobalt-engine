@@ -131,6 +131,18 @@ class GeminiFileSearchManager:
         Upload and index one Markdown file into Gemini File Search.
         """
 
+        self.upload_document(file_path)
+
+        return True
+
+    def upload_document(self, file_path: Path):
+        """
+        Upload and index one Markdown file.
+
+        Returns the created document resource name,
+        or None when Gemini does not report it.
+        """
+
         if not self.store_name:
             raise ValueError(
                 "File Search Store has not been created"
@@ -167,7 +179,9 @@ class GeminiFileSearchManager:
             f"Successfully uploaded: {file_path.name}"
         )
 
-        return True
+        response = getattr(operation, "response", None)
+
+        return getattr(response, "document_name", None)
 
     # ======================================
     # 7. FIND DOCUMENT BY DISPLAY NAME
@@ -201,6 +215,34 @@ class GeminiFileSearchManager:
         print(f"Document not found: {display_name}")
 
         return None
+
+    def index_documents_by_display_name(self):
+        """
+        List the store ONCE and group documents by display name.
+
+        Returns {display_name: [document, ...]}.
+        """
+
+        if not self.store_name:
+            raise ValueError(
+                "File Search Store has not been created"
+            )
+
+        index = {}
+
+        for document in self.client.file_search_stores.documents.list(
+            parent=self.store_name
+        ):
+            index.setdefault(
+                document.display_name, []
+            ).append(document)
+
+        print(
+            f"Indexed {sum(len(v) for v in index.values())} "
+            f"document(s) in store."
+        )
+
+        return index
 
     def find_documents_by_display_name(self, display_name):
         """
