@@ -1,14 +1,14 @@
 ---
-    id: 53216900345875
-    title: "What Access Does OptiSigns Have to My Account and Devices?"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices
-    updated_at: 2026-11-25T17:17:42Z
-    section_id: 26319169224851
-    ---
+id: 53216900345875
+title: "What Access Does OptiSigns Have to My Account and Devices?"
+source_url: https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices
+updated_at: 2026-11-25T17:17:42Z
+section_id: 26319169224851
+---
 
-    # What Access Does OptiSigns Have to My Account and Devices?
+# What Access Does OptiSigns Have to My Account and Devices?
 
-    * [The Basics](#Basics)
+* [The Basics](#Basics)
 * [Why our Team Might Access Your Account](#Why)
 * [How our Remote Device Support Works](#RemoteDeviceSupport)
 * [How you Stay in Control](#Control)
@@ -126,4 +126,3 @@ Contact us at [support@optisigns.com](mailto:support@optisigns.com).
 * [Setting Up Audit Logging](https://support.optisigns.com/hc/en-us/articles/4403332894867?ref=related)
 * [Disk Encryption](https://support.optisigns.com/hc/en-us/articles/40212027797523?ref=related)
 * [Data Residency and OptiSigns](https://support.optisigns.com/hc/en-us/articles/9169378546195?ref=related)
-    

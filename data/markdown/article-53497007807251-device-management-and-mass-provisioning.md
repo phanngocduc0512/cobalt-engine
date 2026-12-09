@@ -1,14 +1,14 @@
 ---
-    id: 53497007807251
-    title: "Device Management and Mass Provisioning"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning
-    updated_at: 2026-11-25T17:47:47Z
-    section_id: 26318650413843
-    ---
+id: 53497007807251
+title: "Device Management and Mass Provisioning"
+source_url: https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning
+updated_at: 2026-11-25T17:47:47Z
+section_id: 26318650413843
+---
 
-    # Device Management and Mass Provisioning
+# Device Management and Mass Provisioning
 
-    * [What You'll Need](#WhatYouNeed)
+* [What You'll Need](#WhatYouNeed)
 * [Devices Tab](#DevicesTab)
   + [Individual Device Management](#IndividualDevice)
     - [Sending Remote Commands](#SendingRemoteCommands)
@@ -266,4 +266,3 @@ Here, put in your Wi-Fi information. These networks can then be pre-assigned to 
 ### That's all!
 
 OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

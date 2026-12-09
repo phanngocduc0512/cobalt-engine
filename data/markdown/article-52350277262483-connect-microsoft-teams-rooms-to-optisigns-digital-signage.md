@@ -1,14 +1,14 @@
 ---
-    id: 52350277262483
-    title: "Connect Microsoft Teams Rooms to OptiSigns Digital Signage"
-    source_url: https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage
-    updated_at: 2026-11-25T17:03:31Z
-    section_id: 26324330971411
-    ---
+id: 52350277262483
+title: "Connect Microsoft Teams Rooms to OptiSigns Digital Signage"
+source_url: https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage
+updated_at: 2026-11-25T17:03:31Z
+section_id: 26324330971411
+---
 
-    # Connect Microsoft Teams Rooms to OptiSigns Digital Signage
+# Connect Microsoft Teams Rooms to OptiSigns Digital Signage
 
-    Turn idle Microsoft Teams Rooms into digital signage. When a room is between meetings, OptiSigns plays your assigned content — announcements, dashboards, branding, menus — right on the room display, and clears it the instant a meeting starts.
+Turn idle Microsoft Teams Rooms into digital signage. When a room is between meetings, OptiSigns plays your assigned content — announcements, dashboards, branding, menus — right on the room display, and clears it the instant a meeting starts.
 
 This guide covers the **two ways to connect a Teams Room to OptiSigns**, so you can pick the one that fits how your organization works.
 
@@ -250,4 +250,3 @@ Step 3 isn't optional: a connection that has failed is parked in an errored stat
 * [How to Use OptiSigns with Microsoft Teams Rooms](https://support.optisigns.com/hc/en-us/articles/36911639377683?ref=related)
 * [Connect Google Meet Hardware to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52412502456083?ref=related)
 * [Connect Zoom Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52069065128723?ref=related)
-    

@@ -1,14 +1,14 @@
 ---
-    id: 55416185869331
-    title: "Broadcast: Send Scheduled Snapshots of Your Dashboards"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards
-    updated_at: 2026-11-25T17:03:09Z
-    section_id: 26588648205715
-    ---
+id: 55416185869331
+title: "Broadcast: Send Scheduled Snapshots of Your Dashboards"
+source_url: https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards
+updated_at: 2026-11-25T17:03:09Z
+section_id: 26588648205715
+---
 
-    # Broadcast: Send Scheduled Snapshots of Your Dashboards
+# Broadcast: Send Scheduled Snapshots of Your Dashboards
 
-    ### In this article, we'll set up a Broadcast that captures a snapshot of your dashboards on a schedule and delivers it by email, to Microsoft Teams, to a webhook, or as a PDF.
+### In this article, we'll set up a Broadcast that captures a snapshot of your dashboards on a schedule and delivers it by email, to Microsoft Teams, to a webhook, or as a PDF.
 
 * [What You'll Need](#WhatYoullNeed)
 * [How It Works](#HowItWorks)
@@ -207,4 +207,3 @@ Each run sends a POST request with a JSON body like this:
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

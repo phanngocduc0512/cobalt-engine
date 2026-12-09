@@ -1,14 +1,14 @@
 ---
-    id: 55895814798739
-    title: "How to Display Salesforce Dashboards and Reports on OptiSigns"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns
-    updated_at: 2026-11-25T17:02:53Z
-    section_id: 26324330971411
-    ---
+id: 55895814798739
+title: "How to Display Salesforce Dashboards and Reports on OptiSigns"
+source_url: https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns
+updated_at: 2026-11-25T17:02:53Z
+section_id: 26324330971411
+---
 
-    # How to Display Salesforce Dashboards and Reports on OptiSigns
+# How to Display Salesforce Dashboards and Reports on OptiSigns
 
-    ### In this article, we'll connect your Salesforce organization so its dashboards and reports display on your OptiSigns screens.
+### In this article, we'll connect your Salesforce organization so its dashboards and reports display on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Check Your Salesforce Licensing First](#CheckYourSalesforceLicensingFirst)
@@ -353,4 +353,3 @@ No Salesforce credentials are stored on the device, and nothing is written back 
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

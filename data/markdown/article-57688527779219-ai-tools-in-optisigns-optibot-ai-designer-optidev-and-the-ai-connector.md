@@ -1,14 +1,14 @@
 ---
-    id: 57688527779219
-    title: "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector"
-    source_url: https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector
-    updated_at: 2026-11-25T17:12:40Z
-    section_id: 26324441989651
-    ---
+id: 57688527779219
+title: "AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector"
+source_url: https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector
+updated_at: 2026-11-25T17:12:40Z
+section_id: 26324441989651
+---
 
-    # AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector
+# AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector
 
-    ### In this article, we'll walk through every way you can use AI with OptiSigns, what happens to your data, and how to turn each AI tool off.
+### In this article, we'll walk through every way you can use AI with OptiSigns, what happens to your data, and how to turn each AI tool off.
 
 * [AI Tools at a Glance](#AIToolsAtAGlance)
 * [OptiBot: Your AI Assistant in the Portal](#OptiBotYourAIAssistantInThePortal)
@@ -156,4 +156,3 @@ No. In **AI Analytics**, the **AI Add-on** and the **AI Camera** app, "AI" stand
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

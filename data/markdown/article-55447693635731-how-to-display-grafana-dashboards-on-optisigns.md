@@ -1,14 +1,14 @@
 ---
-    id: 55447693635731
-    title: "How to Display Grafana Dashboards on OptiSigns"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns
-    updated_at: 2026-11-25T17:12:48Z
-    section_id: 26324441989651
-    ---
+id: 55447693635731
+title: "How to Display Grafana Dashboards on OptiSigns"
+source_url: https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns
+updated_at: 2026-11-25T17:12:48Z
+section_id: 26324441989651
+---
 
-    # How to Display Grafana Dashboards on OptiSigns
+# How to Display Grafana Dashboards on OptiSigns
 
-    ### In this article, we'll walk you through setting up Grafana to display on your OptiSigns digital signs.
+### In this article, we'll walk you through setting up Grafana to display on your OptiSigns digital signs.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Which Setup Applies to You](#WhichSetupAppliesToYou)
@@ -535,4 +535,3 @@ Check these first:
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

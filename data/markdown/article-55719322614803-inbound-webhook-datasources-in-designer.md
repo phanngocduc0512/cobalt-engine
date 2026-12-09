@@ -1,14 +1,14 @@
 ---
-    id: 55719322614803
-    title: "Inbound Webhook DataSources in Designer"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer
-    updated_at: 2026-11-25T17:02:55Z
-    section_id: 42924355604627
-    ---
+id: 55719322614803
+title: "Inbound Webhook DataSources in Designer"
+source_url: https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer
+updated_at: 2026-11-25T17:02:55Z
+section_id: 42924355604627
+---
 
-    # Inbound Webhook DataSources in Designer
+# Inbound Webhook DataSources in Designer
 
-    ### In this article, we'll create an Inbound Webhook DataSource in Designer, send data to it from your own app or automation, and show that data on your screens.
+### In this article, we'll create an Inbound Webhook DataSource in Designer, send data to it from your own app or automation, and show that data on your screens.
 
 * [How It Works and What You'll Need](#HowItWorks)
 * [Create an Inbound Webhook DataSource](#CreateAnInboundWebhookDataSource)
@@ -246,4 +246,3 @@ The status code and the message in the response tell you why:
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

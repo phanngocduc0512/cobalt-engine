@@ -1,14 +1,14 @@
 ---
-    id: 57730354923923
-    title: "Billing: Purchase Orders, Invoices and Tax Exemption"
-    source_url: https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption
-    updated_at: 2026-11-25T17:16:41Z
-    section_id: 26319191493267
-    ---
+id: 57730354923923
+title: "Billing: Purchase Orders, Invoices and Tax Exemption"
+source_url: https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption
+updated_at: 2026-11-25T17:16:41Z
+section_id: 26319191493267
+---
 
-    # Billing: Purchase Orders, Invoices and Tax Exemption
+# Billing: Purchase Orders, Invoices and Tax Exemption
 
-    ### In this article, we'll show you how to get a quote and pay by purchase order or invoice, where to find our W-9 and vendor details, how sales tax and VAT are charged, and how to apply for tax exemption.
+### In this article, we'll show you how to get a quote and pay by purchase order or invoice, where to find our W-9 and vendor details, how sales tax and VAT are charged, and how to apply for tax exemption.
 
 * [Get a Quote and Pay by Purchase Order](#GetAQuoteAndPayByPurchaseOrder)
 * [Pay by Bank Account or Check](#PayByBankAccountOrCheck)
@@ -125,4 +125,3 @@ Paying from a bank account in the portal is available in US dollars only. Accoun
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

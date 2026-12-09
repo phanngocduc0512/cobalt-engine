@@ -1,14 +1,14 @@
 ---
-    id: 55450681344915
-    title: "Connect SharePoint News to OptiSigns Digital Signage"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage
-    updated_at: 2026-11-25T17:10:32Z
-    section_id: 26324023523603
-    ---
+id: 55450681344915
+title: "Connect SharePoint News to OptiSigns Digital Signage"
+source_url: https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage
+updated_at: 2026-11-25T17:10:32Z
+section_id: 26324023523603
+---
 
-    # Connect SharePoint News to OptiSigns Digital Signage
+# Connect SharePoint News to OptiSigns Digital Signage
 
-    ### In this article, we'll connect a Microsoft SharePoint site so its news posts display on your OptiSigns screens.
+### In this article, we'll connect a Microsoft SharePoint site so its news posts display on your OptiSigns screens.
 
 * [What you'll need](#WhatYoullNeed)
 * [Which connection method to use](#WhichConnectionMethodToUse)
@@ -295,4 +295,3 @@ This means that too many requests have been sent to the Microsoft tenant recentl
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

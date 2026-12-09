@@ -1,14 +1,14 @@
 ---
-    id: 52412502456083
-    title: "Connect Google Meet Hardware to OptiSigns Digital Signage"
-    source_url: https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage
-    updated_at: 2026-11-25T17:03:29Z
-    section_id: 26324330971411
-    ---
+id: 52412502456083
+title: "Connect Google Meet Hardware to OptiSigns Digital Signage"
+source_url: https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage
+updated_at: 2026-11-25T17:03:29Z
+section_id: 26324330971411
+---
 
-    # Connect Google Meet Hardware to OptiSigns Digital Signage
+# Connect Google Meet Hardware to OptiSigns Digital Signage
 
-    Turn idle Google Meet hardware into digital signage. When a room is between meetings, OptiSigns plays your assigned content — announcements, dashboards, branding, menus — right on the room display, and the device returns to the normal Meet UI the moment a meeting starts.
+Turn idle Google Meet hardware into digital signage. When a room is between meetings, OptiSigns plays your assigned content — announcements, dashboards, branding, menus — right on the room display, and the device returns to the normal Meet UI the moment a meeting starts.
 
 This guide covers the **two ways to connect Google Meet hardware to OptiSigns**, so you can pick the one that fits how your organization works.
 
@@ -156,4 +156,3 @@ Activating signage on a Meet room uses **one screen license** from your OptiSign
 * [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52350277262483?ref=related)
 * [Connect Zoom Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52069065128723?ref=related)
 * [Connect Cisco Webex Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/51343184586643?ref=related)
-    

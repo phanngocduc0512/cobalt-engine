@@ -1,14 +1,14 @@
 ---
-    id: 52523606879251
-    title: "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App
-    updated_at: 2026-11-25T17:03:27Z
-    section_id: 26324330971411
-    ---
+id: 52523606879251
+title: "OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App"
+source_url: https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App
+updated_at: 2026-11-25T17:03:27Z
+section_id: 26324330971411
+---
 
-    # OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App
+# OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App
 
-    ## About the OptiSigns–Zoom integration
+## About the OptiSigns–Zoom integration
 
 OptiSigns connects to your Zoom account at the account level, using either the OptiSigns app from the Zoom App Marketplace (admin OAuth) or a Server-to-Server OAuth app created in your own Zoom account. The integration lets OptiSigns turn idle Zoom Rooms into digital signage: it lists the Zoom Rooms on your account and uses the Digital Signage feature built into Zoom Rooms to display your OptiSigns content between meetings. No software is installed on the room device, and meetings are never affected — content clears the moment a meeting starts.
 
@@ -112,4 +112,3 @@ Email [support@optisigns.com](mailto:support@optisigns.com) with the subject "Se
 * [Room Integrations: Turn Your Meeting Rooms into Digital Signage](https://support.optisigns.com/hc/en-us/articles/52113036672403?ref=related)
 * [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52350277262483?ref=related)
 * [Assign content to your screens](https://support.optisigns.com/hc/en-us/articles/360016375153?ref=related)
-    

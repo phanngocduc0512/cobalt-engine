@@ -1,14 +1,14 @@
 ---
-    id: 56498363329683
-    title: "How to Use the Air Quality Index App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App
-    updated_at: 2026-11-25T17:15:29Z
-    section_id: 26323968117139
-    ---
+id: 56498363329683
+title: "How to Use the Air Quality Index App"
+source_url: https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App
+updated_at: 2026-11-25T17:15:29Z
+section_id: 26323968117139
+---
 
-    # How to Use the Air Quality Index App
+# How to Use the Air Quality Index App
 
-    ### In this article, we'll show how to display live air quality readings and forecasts on your digital signs with OptiSigns.
+### In this article, we'll show how to display live air quality readings and forecasts on your digital signs with OptiSigns.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Creating an Air Quality Index App](#CreatingAnAirQualityIndexApp)
@@ -130,4 +130,3 @@ Your Air Quality Index app can also be displayed in a Playlist or Schedule, or a
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

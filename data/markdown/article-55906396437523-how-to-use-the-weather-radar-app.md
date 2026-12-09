@@ -1,14 +1,14 @@
 ---
-    id: 55906396437523
-    title: "How to Use the Weather Radar App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App
-    updated_at: 2026-11-25T17:15:38Z
-    section_id: 26323968117139
-    ---
+id: 55906396437523
+title: "How to Use the Weather Radar App"
+source_url: https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App
+updated_at: 2026-11-25T17:15:38Z
+section_id: 26323968117139
+---
 
-    # How to Use the Weather Radar App
+# How to Use the Weather Radar App
 
-    ### In this article, we'll set up the Weather Radar app so a live precipitation radar map plays on your OptiSigns screens.
+### In this article, we'll set up the Weather Radar app so a live precipitation radar map plays on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [How It Works](#HowItWorks)
@@ -128,4 +128,3 @@ The app uses the device's graphics hardware to animate smoothly. Older devices f
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

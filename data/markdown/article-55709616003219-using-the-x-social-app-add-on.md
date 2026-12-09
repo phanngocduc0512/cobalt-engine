@@ -1,14 +1,14 @@
 ---
-    id: 55709616003219
-    title: "Using the X Social App / Add-On"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On
-    updated_at: 2026-11-25T17:14:54Z
-    section_id: 26324141467539
-    ---
+id: 55709616003219
+title: "Using the X Social App / Add-On"
+source_url: https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On
+updated_at: 2026-11-25T17:14:54Z
+section_id: 26324141467539
+---
 
-    # Using the X Social App / Add-On
+# Using the X Social App / Add-On
 
-    ### In this article, we'll set up the X Social app so a live wall of posts from an X profile or hashtag displays on your OptiSigns screens.
+### In this article, we'll set up the X Social app so a live wall of posts from an X profile or hashtag displays on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [How It Works](#HowItWorks)
@@ -205,4 +205,3 @@ New posts are collected up to twice a day, so a post can take several hours to a
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

@@ -1,14 +1,14 @@
 ---
-    id: 57645638683411
-    title: "The New Designer: Complete Feature Guide"
-    source_url: https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide
-    updated_at: 2026-11-25T17:20:22Z
-    section_id: 42593092881043
-    ---
+id: 57645638683411
+title: "The New Designer: Complete Feature Guide"
+source_url: https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide
+updated_at: 2026-11-25T17:20:22Z
+section_id: 42593092881043
+---
 
-    # The New Designer: Complete Feature Guide
+# The New Designer: Complete Feature Guide
 
-    ### In this article, we'll walk through every feature of the New Designer, OptiSigns' new design editor.
+### In this article, we'll walk through every feature of the New Designer, OptiSigns' new design editor.
 
 * [Opening the New Designer](#OpeningTheNewDesigner)
 * [Header - Name, Save and Share](#HeaderNameSaveAndShare)
@@ -481,4 +481,3 @@ On a Mac, shortcuts use **Cmd**. On Windows, they use **Ctrl**. Shortcuts don't 
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

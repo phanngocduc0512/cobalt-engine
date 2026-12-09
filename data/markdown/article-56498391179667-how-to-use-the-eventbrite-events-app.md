@@ -1,14 +1,14 @@
 ---
-    id: 56498391179667
-    title: "How to Use the Eventbrite Events App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App
-    updated_at: 2026-11-25T17:02:45Z
-    section_id: 26324342893715
-    ---
+id: 56498391179667
+title: "How to Use the Eventbrite Events App"
+source_url: https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App
+updated_at: 2026-11-25T17:02:45Z
+section_id: 26324342893715
+---
 
-    # How to Use the Eventbrite Events App
+# How to Use the Eventbrite Events App
 
-    ### In this article, we'll show how to display your upcoming Eventbrite events on your digital signs with OptiSigns.
+### In this article, we'll show how to display your upcoming Eventbrite events on your digital signs with OptiSigns.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Creating an Eventbrite Events App](#CreatingAnEventbriteEventsApp)
@@ -167,4 +167,3 @@ Your Eventbrite Events app can also be displayed in a Playlist or Schedule, or a
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

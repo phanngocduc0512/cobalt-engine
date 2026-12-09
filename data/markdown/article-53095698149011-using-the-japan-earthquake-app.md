@@ -1,14 +1,14 @@
 ---
-    id: 53095698149011
-    title: "Using the Japan Earthquake App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App
-    updated_at: 2026-11-25T17:12:31Z
-    section_id: 26324224269459
-    ---
+id: 53095698149011
+title: "Using the Japan Earthquake App"
+source_url: https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App
+updated_at: 2026-11-25T17:12:31Z
+section_id: 26324224269459
+---
 
-    # Using the Japan Earthquake App
+# Using the Japan Earthquake App
 
-    * [What You'll Need](#WhatYouNeed)
+* [What You'll Need](#WhatYouNeed)
 * [Creating a Japan Earthquake App](#CreateanApp)
 * [Deploying a Japan Earthquake App](#Deploying)
 
@@ -98,4 +98,3 @@ You can also deploy it as part of a split screen, allowing you to show other ass
 ### That's all!
 
 OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns or getting the Earthquake app to work on it, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

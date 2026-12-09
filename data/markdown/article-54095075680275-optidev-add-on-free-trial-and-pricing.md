@@ -1,14 +1,14 @@
 ---
-    id: 54095075680275
-    title: "OptiDev Add-on - Free Trial and Pricing"
-    source_url: https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing
-    updated_at: 2026-12-07T21:27:07Z
-    section_id: 26504586292499
-    ---
+id: 54095075680275
+title: "OptiDev Add-on - Free Trial and Pricing"
+source_url: https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing
+updated_at: 2026-12-07T21:27:07Z
+section_id: 26504586292499
+---
 
-    # OptiDev Add-on - Free Trial and Pricing
+# OptiDev Add-on - Free Trial and Pricing
 
-    ### In this article, we'll go over how the OptiDev add-on works, what it costs, and how its free trial works.
+### In this article, we'll go over how the OptiDev add-on works, what it costs, and how its free trial works.
 
 * [What You'll Need and What OptiDev Does](#WhatYouNeed)
 * [Add-on Licenses and Pricing](#HowLicensesWork)
@@ -216,4 +216,3 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 * [Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector](https://support.optisigns.com/hc/en-us/articles/56987330525587?ref=related)
 * [Host your HTML/JS or Create your own Web App with Hosted Website](https://support.optisigns.com/hc/en-us/articles/7592123111699?ref=related)
 * [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)
-    

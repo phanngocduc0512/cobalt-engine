@@ -1,14 +1,14 @@
 ---
-    id: 55640830295187
-    title: "Using the Japan Transit App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App
-    updated_at: 2026-11-25T17:12:36Z
-    section_id: 26324224269459
-    ---
+id: 55640830295187
+title: "Using the Japan Transit App"
+source_url: https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App
+updated_at: 2026-11-25T17:12:36Z
+section_id: 26324224269459
+---
 
-    # Using the Japan Transit App
+# Using the Japan Transit App
 
-    ### In this article, we'll set up the Japan Transit app so live Toei train or bus departures display on your OptiSigns screens.
+### In this article, we'll set up the Japan Transit app so live Toei train or bus departures display on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Which Stations and Stops Are Covered](#WhichStationsAndStopsAreCovered)
@@ -191,4 +191,3 @@ Departure information comes from the Public Transportation Open Data Center (ODP
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

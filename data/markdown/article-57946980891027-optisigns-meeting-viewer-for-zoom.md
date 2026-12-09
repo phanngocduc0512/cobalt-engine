@@ -1,14 +1,14 @@
 ---
-    id: 57946980891027
-    title: "OptiSigns Meeting Viewer for Zoom"
-    source_url: https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom
-    updated_at: 2026-11-30T17:51:01Z
-    section_id: 26324330971411
-    ---
+id: 57946980891027
+title: "OptiSigns Meeting Viewer for Zoom"
+source_url: https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom
+updated_at: 2026-11-30T17:51:01Z
+section_id: 26324330971411
+---
 
-    # OptiSigns Meeting Viewer for Zoom
+# OptiSigns Meeting Viewer for Zoom
 
-    ### In this article, we'll teach you how to show a live Zoom meeting on your OptiSigns screens.
+### In this article, we'll teach you how to show a live Zoom meeting on your OptiSigns screens.
 
 * [What You'll Need and How It Works](#WhatYoullNeed)
 * [Adding the App](#AddingTheApp)
@@ -239,4 +239,3 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 * [How to use YouTube Live with OptiSigns](https://support.optisigns.com/hc/en-us/articles/1500002131621?ref=related)
 * [Connect Zoom Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52069065128723?ref=related)
 * [OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App](https://support.optisigns.com/hc/en-us/articles/52523606879251?ref=related)
-    

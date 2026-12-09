@@ -1,14 +1,14 @@
 ---
-    id: 55669121864979
-    title: "Using the Flight Schedule App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App
-    updated_at: 2026-11-25T17:12:27Z
-    section_id: 26324224269459
-    ---
+id: 55669121864979
+title: "Using the Flight Schedule App"
+source_url: https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App
+updated_at: 2026-11-25T17:12:27Z
+section_id: 26324224269459
+---
 
-    # Using the Flight Schedule App
+# Using the Flight Schedule App
 
-    ### In this article, we'll set up the Flight Schedule app so live departures or arrivals for your airport display on your OptiSigns screens.
+### In this article, we'll set up the Flight Schedule app so live departures or arrivals for your airport display on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Which Airports Are Covered](#WhichAirportsAreCovered)
@@ -214,4 +214,3 @@ The board hasn't had an update for a while and is showing the last one it receiv
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

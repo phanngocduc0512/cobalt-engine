@@ -1,14 +1,14 @@
 ---
-    id: 58353855836307
-    title: "How to Use Trash to Restore Deleted Content"
-    source_url: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content
-    updated_at: 2026-12-07T23:06:29Z
-    section_id: 26319069331219
-    ---
+id: 58353855836307
+title: "How to Use Trash to Restore Deleted Content"
+source_url: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content
+updated_at: 2026-12-07T23:06:29Z
+section_id: 26319069331219
+---
 
-    # How to Use Trash to Restore Deleted Content
+# How to Use Trash to Restore Deleted Content
 
-    ### In this article, we'll show how to find, restore and permanently delete content in Trash.
+### In this article, we'll show how to find, restore and permanently delete content in Trash.
 
 * [What You'll Need and How Trash Works](#WhatYoullNeed)
 * [Move Content to Trash](#MoveContentToTrash)
@@ -146,4 +146,3 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 * [Multi-select assets in Files/Assets view](https://support.optisigns.com/hc/en-us/articles/1500006056101?ref=related)
 * [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
 * [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)
-    

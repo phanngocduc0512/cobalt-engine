@@ -1,14 +1,14 @@
 ---
-    id: 58092679349907
-    title: "How to Use the 25Live App"
-    source_url: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
-    updated_at: 2026-12-03T20:25:00Z
-    section_id: 26324342893715
-    ---
+id: 58092679349907
+title: "How to Use the 25Live App"
+source_url: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
+updated_at: 2026-12-08T22:59:42Z
+section_id: 26324342893715
+---
 
-    # How to Use the 25Live App
+# How to Use the 25Live App
 
-    ### In this article, we'll show how to display your 25Live events on your digital signs with OptiSigns.
+### In this article, we'll show how to display your 25Live events on your digital signs with OptiSigns.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Creating a 25Live App](#CreatingA25LiveApp)
@@ -232,4 +232,3 @@ Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or con
 * [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
 * [How to Create and Use the Split Screen App](https://support.optisigns.com/hc/en-us/articles/360026559573?ref=related)
 * [OptiSigns - Getting Started Guide](https://support.optisigns.com/hc/en-us/articles/18823504383891?ref=related)
-    

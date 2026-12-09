@@ -1,14 +1,14 @@
 ---
-    id: 53293393593491
-    title: "Refer & Earn: OptiSigns Referral Program"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program
-    updated_at: 2026-11-25T17:16:45Z
-    section_id: 26319191493267
-    ---
+id: 53293393593491
+title: "Refer & Earn: OptiSigns Referral Program"
+source_url: https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program
+updated_at: 2026-11-25T17:16:45Z
+section_id: 26319191493267
+---
 
-    # Refer & Earn: OptiSigns Referral Program
+# Refer & Earn: OptiSigns Referral Program
 
-    * [Eligibility and Rewards](#Eligibility)
+* [Eligibility and Rewards](#Eligibility)
 * [How to Invite Someone](#Invite)
 * [Tracking Credit with the Refer & Earn Page](#TrackingCredit)
 * [Frequently Asked Questions](#FAQs)
@@ -109,4 +109,3 @@ See the [OptiSigns Referral Program Terms](https://www.optisigns.com/terms-of-us
 ### That's all!
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
-    

@@ -1,14 +1,14 @@
 ---
-    id: 53028011485715
-    title: "How to Display a Snowflake Dashboard with OptiSigns"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns
-    updated_at: 2026-11-25T17:03:23Z
-    section_id: 26588648205715
-    ---
+id: 53028011485715
+title: "How to Display a Snowflake Dashboard with OptiSigns"
+source_url: https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns
+updated_at: 2026-11-25T17:03:23Z
+section_id: 26588648205715
+---
 
-    # How to Display a Snowflake Dashboard with OptiSigns
+# How to Display a Snowflake Dashboard with OptiSigns
 
-    * [What You'll Need](#WhatYouNeed)
+* [What You'll Need](#WhatYouNeed)
 * [Creating a Snowflake App](#CreateanApp)
 * [Deploying a Snowflake App](#Deploying)
 * [Frequently Asked Questions](#FAQs)
@@ -144,4 +144,3 @@ Now your Snowflake asset can be displayed securely.
 ### That's all!
 
 OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns or getting Snowflake to work on it, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

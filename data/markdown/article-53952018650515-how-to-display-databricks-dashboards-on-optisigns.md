@@ -1,14 +1,14 @@
 ---
-    id: 53952018650515
-    title: "How to Display Databricks Dashboards on OptiSigns"
-    source_url: https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns
-    updated_at: 2026-11-25T17:12:45Z
-    section_id: 26324441989651
-    ---
+id: 53952018650515
+title: "How to Display Databricks Dashboards on OptiSigns"
+source_url: https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns
+updated_at: 2026-11-25T17:12:45Z
+section_id: 26324441989651
+---
 
-    # How to Display Databricks Dashboards on OptiSigns
+# How to Display Databricks Dashboards on OptiSigns
 
-    ### In this article, we'll walk you through setting up Databricks to display on your OptiSigns digital signs.
+### In this article, we'll walk you through setting up Databricks to display on your OptiSigns digital signs.
 
 * [What You'll Need](#WhatYouNeed)
 * [Create a Service Principal Connection](#CreateConnection)
@@ -291,4 +291,3 @@ Usually, this has to do with an expired or rotated service principal secret. Try
 ### That’s all!
 
 OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns or getting Snowflake to work on it, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    

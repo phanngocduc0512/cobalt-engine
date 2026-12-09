@@ -1,14 +1,14 @@
 ---
-    id: 56493703696659
-    title: "How to Display Datadog Dashboards on OptiSigns"
-    source_url: https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns
-    updated_at: 2026-12-01T04:08:56Z
-    section_id: 26324330971411
-    ---
+id: 56493703696659
+title: "How to Display Datadog Dashboards on OptiSigns"
+source_url: https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns
+updated_at: 2026-12-01T04:08:56Z
+section_id: 26324330971411
+---
 
-    # How to Display Datadog Dashboards on OptiSigns
+# How to Display Datadog Dashboards on OptiSigns
 
-    ### In this article, we'll connect your Datadog organization so its dashboards display live on your OptiSigns screens.
+### In this article, we'll connect your Datadog organization so its dashboards display live on your OptiSigns screens.
 
 * [What You'll Need](#WhatYoullNeed)
 * [Prepare Your Datadog Organization](#PrepareYourDatadogOrganization)
@@ -244,4 +244,3 @@ No. OptiSigns does not copy your dashboard data. Datadog draws the dashboard dir
 ### That’s all!
 
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
-    
