@@ -1,0 +1,76 @@
+Booting VM for replica 1
+2026-12-10 10:50:50,116 [INFO] Starting OptiBot Daily Sync...
+Gemini File Search initialized!
+2026-12-10 10:50:50,207 [INFO] 
+2026-12-10 10:50:50,208 [INFO] =======================================================
+2026-12-10 10:50:50,208 [INFO] STARTING DAILY SYNC
+2026-12-10 10:50:50,208 [INFO] =======================================================
+2026-12-10 10:50:50,208 [INFO] No pending cleanup tasks.
+2026-12-10 10:50:50,208 [INFO] Starting Zendesk scraping...
+Fetching: https://support.optisigns.com/api/v2/help_center/articles.json
+Total collected: 10
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=2&per_page=10
+Total collected: 20
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=3&per_page=10
+Total collected: 30
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=4&per_page=10
+Total collected: 40
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=5&per_page=10
+Total collected: 50
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=6&per_page=10
+Total collected: 60
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=7&per_page=10
+Total collected: 70
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=8&per_page=10
+Total collected: 80
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=9&per_page=10
+Total collected: 90
+Fetching: https://support.optisigns.com/api/v2/help_center/en-us/articles.json?page=10&per_page=10
+Total collected: 100
+
+Saved 106 articles to /app/data/state/articles.json
+2026-12-10 10:50:55,563 [INFO] Fetched 106 articles from Zendesk
+2026-12-10 10:50:56,475 [INFO] Markdown conversion completed: 106 successful, 0 failed
+2026-12-10 10:50:56,475 [INFO] Starting change detection...
+Indexed 106 document(s) in store.
+2026-12-10 10:50:59,930 [INFO] State loaded from Gemini: 106 document(s) tracked.
+2026-12-10 10:50:59,939 [INFO] ========== CHANGE DETECTION RESULT ==========
+2026-12-10 10:50:59,940 [INFO] Total articles: 106
+2026-12-10 10:50:59,940 [INFO] Added: 0
+2026-12-10 10:50:59,940 [INFO] Updated: 2
+2026-12-10 10:50:59,940 [INFO] Skipped: 104
+2026-12-10 10:50:59,940 [INFO] UPDATED: article-40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+2026-12-10 10:50:59,940 [INFO] UPDATED: article-58092679349907-how-to-use-the-25live-app.md
+2026-12-10 10:50:59,940 [INFO] No new articles to upload.
+2026-12-10 10:50:59,940 [INFO] Processing 2 updated articles...
+2026-12-10 10:50:59,940 [INFO] [1/2] Updating article: article-40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+Uploading: article-40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+Waiting for Gemini indexing...
+Successfully uploaded: article-40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+Deleting document: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article40671590645651howtop-sfvsj5y5y9is
+Successfully deleted: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article40671590645651howtop-sfvsj5y5y9is
+2026-12-10 10:51:10,711 [INFO] Old document deleted: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article40671590645651howtop-sfvsj5y5y9is
+2026-12-10 10:51:10,711 [INFO] Successfully synchronized updated article: article-40671590645651-how-to-play-licensed-background-music-on-digital-signs-with-optisound.md
+2026-12-10 10:51:12,712 [INFO] [2/2] Updating article: article-58092679349907-how-to-use-the-25live-app.md
+Uploading: article-58092679349907-how-to-use-the-25live-app.md
+Waiting for Gemini indexing...
+Successfully uploaded: article-58092679349907-how-to-use-the-25live-app.md
+Deleting document: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article58092679349907howtou-8gp7hgwkgcsy
+2026-12-10 10:51:23,337 [INFO] Old document deleted: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article58092679349907howtou-8gp7hgwkgcsy
+2026-12-10 10:51:23,337 [INFO] Successfully synchronized updated article: article-58092679349907-how-to-use-the-25live-app.md
+Successfully deleted: fileSearchStores/optisignsknowledgebase-dqn83v06v9jn/documents/article58092679349907howtou-8gp7hgwkgcsy
+2026-12-10 10:51:23,344 [INFO] Manifest updated for 2 article(s).
+2026-12-10 10:51:23,345 [INFO] 
+2026-12-10 10:51:23,345 [INFO] =======================================================
+2026-12-10 10:51:23,345 [INFO] DAILY SYNC RESULT
+2026-12-10 10:51:23,345 [INFO] =======================================================
+2026-12-10 10:51:23,345 [INFO] Added: 0
+2026-12-10 10:51:23,345 [INFO] Updated: 2
+2026-12-10 10:51:23,345 [INFO] Skipped: 104
+2026-12-10 10:51:23,345 [INFO] Failed: 0
+2026-12-10 10:51:23,345 [INFO] Successfully synchronized: 2
+2026-12-10 10:51:23,345 [INFO] Cleanup pending: 0
+2026-12-10 10:51:23,345 [INFO] Log file: /app/logs/daily_sync.log
+2026-12-10 10:51:23,353 [INFO] =======================================================
+2026-12-10 10:51:23,354 [INFO] OptiBot Daily Sync completed successfully.
+Stopping VM for replica 1

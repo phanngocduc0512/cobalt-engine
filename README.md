@@ -99,7 +99,25 @@ The overlap preserves context between adjacent chunks and improves retrieval whe
 
 ## 5. Daily Job and Verification
 
-- **Daily job logs:** [Add deployed job logs URL]
-- **Assistant test screenshot:** `docs/images/assistant-youtube-answer.png`
+**Deployment:** the sync runs as a container job on [Railway](https://railway.com) (service `sync-job`, project `optibot-daily-sync`).
+
+- Start command: `python main.py` (one sync cycle, then exit).
+- Cron schedule: `0 2 * * *` (UTC), which is 09:00 in Vietnam (`Asia/Ho_Chi_Minh`).
+- Environment variables: `GEMINI_API_KEY`, `GEMINI_FILE_SEARCH_STORE_NAME`.
+- State: the content hash of every document is stored in Gemini custom metadata, so the job does not need a persistent disk.
+
+**Daily job logs:** the log of a real run on Railway is saved in [`docs/evidence/railway-daily-sync.log`](docs/evidence/railway-daily-sync.log). Result of that run:
+
+```
+Added: 0
+Updated: 2
+Skipped: 104
+Failed: 0
+OptiBot Daily Sync completed successfully.
+```
+
+The same run in the Railway dashboard: Project `optibot-daily-sync` → service `sync-job` → Deployments → View logs (requires a Railway login).
+
+**Assistant test screenshot:** `docs/images/assistant-youtube-answer.png`
 
 The assistant is configured to answer only from the uploaded documentation and cite relevant article URLs.
