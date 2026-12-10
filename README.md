@@ -2,6 +2,8 @@
 
 An AI-powered customer support assistant built with Google Gemini and the OptiSigns Help Center knowledge base. The project includes automated article scraping, Markdown conversion, document indexing, and daily knowledge base synchronization.
 
+**Live demo:** https://chat-web-production-67fc000f.up.railway.app
+
 ## 1. Setup
 
 **Requirements:** Python 3.11+, Docker (optional), and a Google Gemini API key.
@@ -105,6 +107,8 @@ The overlap preserves context between adjacent chunks and improves retrieval whe
 - Cron schedule: `0 2 * * *` (UTC), which is 09:00 in Vietnam (`Asia/Ho_Chi_Minh`).
 - Environment variables: `GEMINI_API_KEY`, `GEMINI_FILE_SEARCH_STORE_NAME`.
 - State: the content hash of every document is stored in Gemini custom metadata, so the job does not need a persistent disk.
+
+**Chat web app:** Railway service `chat-web` in the same project, start command `uvicorn src.web.app:app --host 0.0.0.0 --port 8000`, with `PORT=8000` and `ENABLE_SCHEDULER=false` (the sync is already handled by `sync-job`).
 
 **Daily job logs:** the log of a real run on Railway is saved in [`docs/evidence/railway-daily-sync.log`](docs/evidence/railway-daily-sync.log). Result of that run:
 

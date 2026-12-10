@@ -26,6 +26,9 @@ SYNC_HOUR = int(os.getenv("SYNC_HOUR", "9"))
 SYNC_MINUTE = int(os.getenv("SYNC_MINUTE", "0"))
 SYNC_TIMEZONE = os.getenv("SYNC_TIMEZONE", "Asia/Ho_Chi_Minh")
 
+# Set to "false" when a separate cron job already runs the sync.
+ENABLE_SCHEDULER = os.getenv("ENABLE_SCHEDULER", "true").lower() == "true"
+
 # Optional token to trigger a sync manually via POST /api/sync.
 ADMIN_TOKEN = os.getenv("ADMIN_TOKEN")
 
@@ -73,25 +76,30 @@ async def lifespan(app: FastAPI):
     app.state.rag = GeminiRAGService()
 
     scheduler = BackgroundScheduler(timezone=SYNC_TIMEZONE)
-    scheduler.add_job(
-        run_sync_job,
-        CronTrigger(
-            hour=SYNC_HOUR,
-            minute=SYNC_MINUTE,
-            timezone=SYNC_TIMEZONE
-        ),
-        id="daily_sync",
-        max_instances=1,
-        coalesce=True,
-        misfire_grace_time=3600
-    )
+    if ENABLE_SCHEDULER:
+        scheduler.add_job(
+            run_sync_job,
+            CronTrigger(
+                hour=SYNC_HOUR,
+                minute=SYNC_MINUTE,
+                timezone=SYNC_TIMEZONE
+            ),
+            id="daily_sync",
+            max_instances=1,
+            coalesce=True,
+            misfire_grace_time=3600
+        )
+
     scheduler.start()
     app.state.scheduler = scheduler
 
-    logging.info(
-        "Scheduler started: daily sync at %02d:%02d (%s)",
-        SYNC_HOUR, SYNC_MINUTE, SYNC_TIMEZONE
-    )
+    if ENABLE_SCHEDULER:
+        logging.info(
+            "Scheduler started: daily sync at %02d:%02d (%s)",
+            SYNC_HOUR, SYNC_MINUTE, SYNC_TIMEZONE
+        )
+    else:
+        logging.info("In-process scheduler disabled.")
 
     yield
 

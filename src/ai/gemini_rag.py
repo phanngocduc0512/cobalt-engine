@@ -16,6 +16,7 @@ from google.genai import errors, types
 BASE_DIR = Path(__file__).resolve().parents[2]
 ENV_PATH = BASE_DIR / ".env"
 MARKDOWN_DIR = BASE_DIR / "data" / "markdown"
+ARTICLE_URL = "https://support.optisigns.com/hc/en-us/articles/{}"
 
 STORE_NAME_ENV = "GEMINI_FILE_SEARCH_STORE_NAME"
 
@@ -158,6 +159,16 @@ class GeminiRAGService:
         try:
             head = path.read_text(encoding="utf-8")[:2000]
         except OSError:
+            # No local Markdown (e.g. web container): the filename
+            # "article-<id>-<slug>.md" is enough to build the link.
+            match = re.fullmatch(r"article-(\d+)-(.+)\.md", path.name)
+
+            if match:
+                source["url"] = ARTICLE_URL.format(match.group(1))
+                source["title"] = (
+                    match.group(2).replace("-", " ").capitalize()
+                )
+
             return source
 
         url = re.search(r"^\s*source_url:\s*(\S+)", head, re.M)
