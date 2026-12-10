@@ -64,25 +64,29 @@ Synchronization state is maintained in `data/state/sync_manifest.json`.
 
 ## 3. Run with Docker
 
+The image runs **one sync cycle and exits** by default (exit code `0` means success). This is what a cloud scheduler (Railway, DigitalOcean, ...) starts on a cron.
+
 ```bash
 docker build -t cobalt-engine .
 
-docker run -d --name optibot -p 8000:8000 --env-file .env \
-  -v "$(pwd)/data:/app/data" \
-  -v "$(pwd)/logs:/app/logs" \
-  cobalt-engine
+docker run --rm --env-file .env cobalt-engine
 ```
 
-The container serves the chat UI on port 8000 and runs the daily 09:00 sync inside the same process.
-Mount `data/` as a persistent volume, otherwise the sync manifest is lost on restart.
+Sync state does not need a persistent disk: each document stored in Gemini carries its content hash (`sha256`) in custom metadata, and the next run compares against it. `data/state/sync_manifest.json` is only a seed for documents uploaded before this was added.
 
-Run a single sync cycle instead (exit code `0` means success):
+Run the chat UI with its in-process 09:00 scheduler instead (single instance only):
 
 ```bash
-docker run --rm --env-file .env \
-  -v "$(pwd)/data:/app/data" -v "$(pwd)/logs:/app/logs" \
-  cobalt-engine python main.py
+docker run -d -p 8000:8000 --env-file .env cobalt-engine \
+  uvicorn src.web.app:app --host 0.0.0.0 --port 8000
 ```
+
+## Deploying the daily job
+
+Use any platform that can run a container on a cron schedule. Schedules are usually UTC, so 09:00 in Vietnam (`Asia/Ho_Chi_Minh`) is `0 2 * * *`.
+
+- Start command: `python main.py` (the image default).
+- Environment variables: `GEMINI_API_KEY`, `GEMINI_FILE_SEARCH_STORE_NAME`.
 
 ## 4. Knowledge Base and Chunking Strategy
 

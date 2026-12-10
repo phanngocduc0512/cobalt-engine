@@ -24,6 +24,10 @@ EMBEDDING_MODEL = "models/gemini-embedding-001"
 MAX_TOKENS_PER_CHUNK = 500
 MAX_OVERLAP_TOKENS = 50
 
+# Content hash stored on each Gemini document so the sync
+# does not depend on local state (works on ephemeral disks).
+SHA256_METADATA_KEY = "sha256"
+
 POLL_INTERVAL = 5
 UPLOAD_DELAY = 2
 
@@ -126,6 +130,18 @@ class GeminiFileSearchManager:
     # 6. UPLOAD SINGLE FILE
     # ======================================
 
+    @staticmethod
+    def get_document_sha256(document):
+        """
+        Read the content hash stored in a document's custom metadata.
+        """
+
+        for item in getattr(document, "custom_metadata", None) or []:
+            if item.key == SHA256_METADATA_KEY:
+                return item.string_value
+
+        return None
+
     def upload_single_file(self, file_path: Path):
         """
         Upload and index one Markdown file into Gemini File Search.
@@ -135,7 +151,7 @@ class GeminiFileSearchManager:
 
         return True
 
-    def upload_document(self, file_path: Path):
+    def upload_document(self, file_path: Path, sha256=None):
         """
         Upload and index one Markdown file.
 
@@ -155,21 +171,29 @@ class GeminiFileSearchManager:
 
         print(f"Uploading: {file_path.name}")
 
+        config = {
+            "display_name": file_path.name,
+            "mime_type": "text/plain",
+            "chunking_config": {
+                "white_space_config": {
+                    "max_tokens_per_chunk": MAX_TOKENS_PER_CHUNK,
+                    "max_overlap_tokens": MAX_OVERLAP_TOKENS
+                }
+            }
+        }
+
+        if sha256:
+            config["custom_metadata"] = [{
+                "key": SHA256_METADATA_KEY,
+                "string_value": sha256
+            }]
+
         operation = (
             self.client.file_search_stores
             .upload_to_file_search_store(
                 file=str(file_path),
                 file_search_store_name=self.store_name,
-                config={
-                    "display_name": file_path.name,
-                    "mime_type": "text/plain",
-                    "chunking_config": {
-                        "white_space_config": {
-                            "max_tokens_per_chunk": MAX_TOKENS_PER_CHUNK,
-                            "max_overlap_tokens": MAX_OVERLAP_TOKENS
-                        }
-                    }
-                }
+                config=config
             )
         )
 

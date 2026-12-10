@@ -11,19 +11,23 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy application source and required data
+# Copy application source.
+# Markdown is regenerated on every run. The committed manifest only seeds
+# state for documents uploaded before hashes were stored in Gemini metadata.
 COPY src/ ./src/
 COPY scripts/ ./scripts/
-COPY data/markdown/ ./data/markdown/
-COPY data/state/ ./data/state/
+COPY data/state/sync_manifest.json ./data/state/sync_manifest.json
 COPY main.py .
 
-# Create log directory
-RUN mkdir -p logs
+RUN mkdir -p data/markdown data/state logs
 
 ENV TZ=Asia/Ho_Chi_Minh
-EXPOSE 8000
+ENV PYTHONUNBUFFERED=1
 
-# Web UI + in-process daily sync scheduler (09:00).
-# One-off sync: docker run ... python main.py
-CMD ["uvicorn", "src.web.app:app", "--host", "0.0.0.0", "--port", "8000"]
+# Default: run ONE sync cycle and exit (exit code 0 = success).
+# Cloud schedulers (Railway, DigitalOcean, ...) start this on a cron.
+CMD ["python", "main.py"]
+
+# Chat UI + in-process 09:00 scheduler (single instance only):
+#   docker run -p 8000:8000 --env-file .env <image> \
+#     uvicorn src.web.app:app --host 0.0.0.0 --port 8000

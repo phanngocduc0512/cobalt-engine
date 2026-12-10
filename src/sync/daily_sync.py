@@ -83,6 +83,8 @@ class DailySync:
 
         self.cleanup_pending = self.load_cleanup_pending()
 
+        self.remote_index = None
+
     # =====================================================
     # 1. LOAD CLEANUP PENDING
     # =====================================================
@@ -300,6 +302,8 @@ class DailySync:
     def detect_changes(self):
         logging.info("Starting change detection...")
 
+        self.sync_manifest_with_remote()
+
         current_articles = self.hash_manager.scan_markdown_files()
 
         # Do not synchronize stale Markdown when conversion failed.
@@ -338,9 +342,68 @@ class DailySync:
     def get_remote_index(self):
         """
         Snapshot of documents in the Gemini store, keyed by filename.
+        Listed once per run and reused.
         """
 
-        return self.gemini_manager.index_documents_by_display_name()
+        if self.remote_index is None:
+            self.remote_index = (
+                self.gemini_manager.index_documents_by_display_name()
+            )
+
+        return self.remote_index
+
+    def sync_manifest_with_remote(self):
+        """
+        Rebuild the manifest from Gemini (source of truth).
+
+        Each document stores its content hash in custom metadata, so
+        the job works even when local disk is wiped between runs.
+        Documents uploaded before this feature have no hash; for those
+        the local manifest entry is used as a fallback.
+        """
+
+        local_manifest = self.hash_manager.manifest
+        local_by_filename = {
+            item.get("filename"): (article_id, item)
+            for article_id, item in local_manifest.items()
+        }
+
+        manifest = {}
+
+        for filename, documents in self.get_remote_index().items():
+            sha256 = next(
+                (
+                    sha for sha in (
+                        self.gemini_manager.get_document_sha256(document)
+                        for document in documents
+                    )
+                    if sha
+                ),
+                None
+            )
+
+            try:
+                article_id = self.hash_manager.extract_article_id(
+                    Path(filename)
+                )
+            except ValueError:
+                continue
+
+            if sha256:
+                manifest[article_id] = {
+                    "filename": filename,
+                    "sha256": sha256
+                }
+
+            elif filename in local_by_filename:
+                manifest[article_id] = local_by_filename[filename][1]
+
+        self.hash_manager.manifest = manifest
+
+        logging.info(
+            "State loaded from Gemini: %s document(s) tracked.",
+            len(manifest)
+        )
 
     # =====================================================
     # 8. PROCESS ADDED
@@ -395,14 +458,10 @@ class DailySync:
                     continue
 
                 # Upload only when no document exists.
-                result = self.gemini_manager.upload_single_file(
-                    file_path
+                self.gemini_manager.upload_document(
+                    file_path,
+                    sha256=article["sha256"]
                 )
-
-                if result is not True:
-                    raise RuntimeError(
-                        f"Gemini upload did not complete: {filename}"
-                    )
 
                 self.successful_ids.add(article_id)
 
@@ -463,7 +522,8 @@ class DailySync:
 
                 # Step 2: Upload the new version.
                 new_document_name = self.gemini_manager.upload_document(
-                    file_path
+                    file_path,
+                    sha256=article["sha256"]
                 )
 
                 # Step 3: Make sure the new document was created.

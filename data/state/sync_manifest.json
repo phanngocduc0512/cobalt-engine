@@ -1,125 +1,13 @@
 {
-  "last_synced_at": "2026-12-09T15:32:53.579957+00:00",
+  "last_synced_at": "2026-12-09T16:22:43.662915+00:00",
   "articles": {
-    "52350277262483": {
-      "filename": "article-52350277262483-connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
-      "sha256": "231be1296da8dee408cab23e3609613fc135e861c16135374df8f43c0e3e68a5"
+    "360051014713": {
+      "filename": "article-360051014713-how-to-use-youtube-with-optisigns.md",
+      "sha256": "89826eb3dbd3c1601af5ba4e783dfcb5f93c0322546de2dbe86f9a243e333474"
     },
-    "52412502456083": {
-      "filename": "article-52412502456083-connect-google-meet-hardware-to-optisigns-digital-signage.md",
-      "sha256": "2bf4478b8c1fb2939f6d725fc0fca0b1a6f740bf32969eed5130bc06cd8afe77"
-    },
-    "52523606879251": {
-      "filename": "article-52523606879251-optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
-      "sha256": "6e8d8d140cf788562eb6020a7741cee9d6250f6cef3ea750d47dd54ce14f60e2"
-    },
-    "53028011485715": {
-      "filename": "article-53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns.md",
-      "sha256": "7b5873ecc4e58ed719042e73183d259acbb7c6e2d28ae808e8da16308aa1ec7e"
-    },
-    "53095698149011": {
-      "filename": "article-53095698149011-using-the-japan-earthquake-app.md",
-      "sha256": "83a3d0d12a69cc9c8ecb6f6344d721463c7f6ec6477dce3a152ce6899601f0cd"
-    },
-    "53216900345875": {
-      "filename": "article-53216900345875-what-access-does-optisigns-have-to-my-account-and-devices.md",
-      "sha256": "f4001aab3050fe056364ef5bed3ef5564cfff5f3639b5df66ea26eb311914118"
-    },
-    "53293393593491": {
-      "filename": "article-53293393593491-refer-earn-optisigns-referral-program.md",
-      "sha256": "1788f265c78e91323374f754413154580ba14a9c2657da7eae874b67e7a6ba43"
-    },
-    "53497007807251": {
-      "filename": "article-53497007807251-device-management-and-mass-provisioning.md",
-      "sha256": "66a3e57da378d3b78109cc0d4d0e4363ca843e8c2d409c4c9277fbe0128dd3f8"
-    },
-    "53952018650515": {
-      "filename": "article-53952018650515-how-to-display-databricks-dashboards-on-optisigns.md",
-      "sha256": "2db43d0c42a00b9cf987ef88b457cc7f57faff4e2452c269ae15f3c4b679663e"
-    },
-    "54095075680275": {
-      "filename": "article-54095075680275-optidev-add-on-free-trial-and-pricing.md",
-      "sha256": "6a05efd3a5015620f72b4653f74f28b76c02f645085d49361cbbf47bad2bf0b0"
-    },
-    "55416185869331": {
-      "filename": "article-55416185869331-broadcast-send-scheduled-snapshots-of-your-dashboards.md",
-      "sha256": "8de6560ad7c0a96d13c9038df2e15038ea951fc40718503d525ab0e62d0bd0ff"
-    },
-    "55416186918163": {
-      "filename": "article-55416186918163-how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
-      "sha256": "7eefa81fed810a98528e573f747985b3c9261fb949f807ae8544c6449122e37e"
-    },
-    "55447693635731": {
-      "filename": "article-55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
-      "sha256": "7de754cbb9940bbb493c237b13974f6c34811acb9a0e831f70b04832ce24cb05"
-    },
-    "55450681344915": {
-      "filename": "article-55450681344915-connect-sharepoint-news-to-optisigns-digital-signage.md",
-      "sha256": "eb81747dbad7df352567be7997a0941b84e23cb6e3e889423d7764780d9090d7"
-    },
-    "55640830295187": {
-      "filename": "article-55640830295187-using-the-japan-transit-app.md",
-      "sha256": "57db4ab6818029a6f2f551b2e9e146d61b7770c682fd8c9040ba213cf832c24a"
-    },
-    "55669121864979": {
-      "filename": "article-55669121864979-using-the-flight-schedule-app.md",
-      "sha256": "52cfee497537404e05cd78c123f034c46651213fed2d8efe3c35ce7469b4065a"
-    },
-    "55709616003219": {
-      "filename": "article-55709616003219-using-the-x-social-app-add-on.md",
-      "sha256": "e7c7ead9c4e7b1f0df6eb4fb5815e58de469603eae91066cdf3e78f0aa5172eb"
-    },
-    "55719322614803": {
-      "filename": "article-55719322614803-inbound-webhook-datasources-in-designer.md",
-      "sha256": "c8e20706be9284c614ca3859c18af652e9883dd0b8cb3e4c3e8d5a2ae865dcaa"
-    },
-    "55895814798739": {
-      "filename": "article-55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
-      "sha256": "43c4ab702bcb708a58182c0804d9da1ea0adb63a1cfb1d066177e86b3865d597"
-    },
-    "55906396437523": {
-      "filename": "article-55906396437523-how-to-use-the-weather-radar-app.md",
-      "sha256": "59eb91a72354d5183aa574d707b2eb22c242a470e464ca90f92722c24e2a2494"
-    },
-    "56493703696659": {
-      "filename": "article-56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
-      "sha256": "c3e577f6dc14810db19d9696036e61132f769c9568b01b1cdd94e1dc938dd556"
-    },
-    "56498363329683": {
-      "filename": "article-56498363329683-how-to-use-the-air-quality-index-app.md",
-      "sha256": "80a5215947c8f97ee90d8db1ecb50a1e199fc9affc3e0457336d74ebc0e6afb7"
-    },
-    "56498391179667": {
-      "filename": "article-56498391179667-how-to-use-the-eventbrite-events-app.md",
-      "sha256": "aa6842824bd729559d3ec8b3511e661121512120d7f262ae1e6d7b6438b5ae51"
-    },
-    "56987330525587": {
-      "filename": "article-56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
-      "sha256": "aa0c59b45e6c03d59a311bb11833c2b51f842ce30cdea54759252b7634702853"
-    },
-    "57645638683411": {
-      "filename": "article-57645638683411-the-new-designer-complete-feature-guide.md",
-      "sha256": "28ff643840306020de8460d937455ac58e20e7324c0adb34534af0c0e9afc8c3"
-    },
-    "57688527779219": {
-      "filename": "article-57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
-      "sha256": "b6af4222075f0609808b047b0cdd827b7a62ddd1048c8a14f0de15403836b229"
-    },
-    "57730354923923": {
-      "filename": "article-57730354923923-billing-purchase-orders-invoices-and-tax-exemption.md",
-      "sha256": "7eef4b7b8bdfe0cde17147a31bf54f759c82dac5a2e199ba48f84599edd19d93"
-    },
-    "57946980891027": {
-      "filename": "article-57946980891027-optisigns-meeting-viewer-for-zoom.md",
-      "sha256": "860069581ca1724f595762002858342ed0ea97ed2da25d0d54f85e440cc36689"
-    },
-    "58092679349907": {
-      "filename": "article-58092679349907-how-to-use-the-25live-app.md",
-      "sha256": "6863a633bd1329ae11b8ea21a575565cd5fa3d4b21cc5c48a312d2b948d97ff6"
-    },
-    "58353855836307": {
-      "filename": "article-58353855836307-how-to-use-trash-to-restore-deleted-content.md",
-      "sha256": "fb0a9eacc5313310fa9440732694733e963e701c157aac7183357c6c2ae9fb5e"
+    "1500002131621": {
+      "filename": "article-1500002131621-how-to-use-youtube-live-with-optisigns.md",
+      "sha256": "902cb257a8de32bcccf04a66dccc5e6b1232d5d6da3c0031b15f1380766e05f3"
     },
     "20062273670163": {
       "filename": "article-20062273670163-how-to-control-and-schedule-playlist-items.md",
@@ -305,6 +193,22 @@
       "filename": "article-35184720136595-how-to-install-a-root-certificate-and-display-an-internal-website-on-screens.md",
       "sha256": "973ec4870b8555184d7e750681eda3705edc723eba156b7d216029ce5136c200"
     },
+    "360051014773": {
+      "filename": "article-360051014773-show-youtube-video-s-subtitle-closed-caption.md",
+      "sha256": "2136ed9350c805c5adf3c1e3ca77331ca1fbe83ab2cb99ee0115330ac2897df8"
+    },
+    "360059386254": {
+      "filename": "article-360059386254-how-to-use-the-youtube-playlist-app-with-optisigns.md",
+      "sha256": "e9dcc168f781cf5c661bd9f84d1b41c33470c165f9fa0d5b8d2861026559fed4"
+    },
+    "360060202914": {
+      "filename": "article-360060202914-how-to-use-youtube-channel-with-optisigns.md",
+      "sha256": "d818ecb374ae0699f27285561f83a7bf06758eb468f9151ccb2af29e8f2c2496"
+    },
+    "360060284174": {
+      "filename": "article-360060284174-how-to-use-youtube-live-schedule-with-optisigns.md",
+      "sha256": "761b83aa994cc66c04987ee04809cc329bb571a77649121e95af9e072e7d47a4"
+    },
     "36501302096915": {
       "filename": "article-36501302096915-how-to-access-the-troubleshooting-page-of-the-optisigns-player.md",
       "sha256": "2d16d0cb1ba8c015c22495500c0a33cf8ea2e0e926b6652abfa5b143d94d49a7"
@@ -401,29 +305,125 @@
       "filename": "article-52113036672403-room-integrations-turn-your-meeting-rooms-into-digital-signage.md",
       "sha256": "b5bed290544cc7e04ea0c2c0b50b3cb780d8c6c1dd1bf560ae7f46a9f13244f5"
     },
-    "1500002131621": {
-      "filename": "article-1500002131621-how-to-use-youtube-live-with-optisigns.md",
-      "sha256": "902cb257a8de32bcccf04a66dccc5e6b1232d5d6da3c0031b15f1380766e05f3"
+    "52350277262483": {
+      "filename": "article-52350277262483-connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
+      "sha256": "231be1296da8dee408cab23e3609613fc135e861c16135374df8f43c0e3e68a5"
     },
-    "360051014713": {
-      "filename": "article-360051014713-how-to-use-youtube-with-optisigns.md",
-      "sha256": "89826eb3dbd3c1601af5ba4e783dfcb5f93c0322546de2dbe86f9a243e333474"
+    "52412502456083": {
+      "filename": "article-52412502456083-connect-google-meet-hardware-to-optisigns-digital-signage.md",
+      "sha256": "2bf4478b8c1fb2939f6d725fc0fca0b1a6f740bf32969eed5130bc06cd8afe77"
     },
-    "360051014773": {
-      "filename": "article-360051014773-show-youtube-video-s-subtitle-closed-caption.md",
-      "sha256": "2136ed9350c805c5adf3c1e3ca77331ca1fbe83ab2cb99ee0115330ac2897df8"
+    "52523606879251": {
+      "filename": "article-52523606879251-optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
+      "sha256": "6e8d8d140cf788562eb6020a7741cee9d6250f6cef3ea750d47dd54ce14f60e2"
     },
-    "360059386254": {
-      "filename": "article-360059386254-how-to-use-the-youtube-playlist-app-with-optisigns.md",
-      "sha256": "e9dcc168f781cf5c661bd9f84d1b41c33470c165f9fa0d5b8d2861026559fed4"
+    "53028011485715": {
+      "filename": "article-53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns.md",
+      "sha256": "7b5873ecc4e58ed719042e73183d259acbb7c6e2d28ae808e8da16308aa1ec7e"
     },
-    "360060202914": {
-      "filename": "article-360060202914-how-to-use-youtube-channel-with-optisigns.md",
-      "sha256": "d818ecb374ae0699f27285561f83a7bf06758eb468f9151ccb2af29e8f2c2496"
+    "53095698149011": {
+      "filename": "article-53095698149011-using-the-japan-earthquake-app.md",
+      "sha256": "83a3d0d12a69cc9c8ecb6f6344d721463c7f6ec6477dce3a152ce6899601f0cd"
     },
-    "360060284174": {
-      "filename": "article-360060284174-how-to-use-youtube-live-schedule-with-optisigns.md",
-      "sha256": "761b83aa994cc66c04987ee04809cc329bb571a77649121e95af9e072e7d47a4"
+    "53216900345875": {
+      "filename": "article-53216900345875-what-access-does-optisigns-have-to-my-account-and-devices.md",
+      "sha256": "f4001aab3050fe056364ef5bed3ef5564cfff5f3639b5df66ea26eb311914118"
+    },
+    "53293393593491": {
+      "filename": "article-53293393593491-refer-earn-optisigns-referral-program.md",
+      "sha256": "1788f265c78e91323374f754413154580ba14a9c2657da7eae874b67e7a6ba43"
+    },
+    "53497007807251": {
+      "filename": "article-53497007807251-device-management-and-mass-provisioning.md",
+      "sha256": "66a3e57da378d3b78109cc0d4d0e4363ca843e8c2d409c4c9277fbe0128dd3f8"
+    },
+    "53952018650515": {
+      "filename": "article-53952018650515-how-to-display-databricks-dashboards-on-optisigns.md",
+      "sha256": "2db43d0c42a00b9cf987ef88b457cc7f57faff4e2452c269ae15f3c4b679663e"
+    },
+    "54095075680275": {
+      "filename": "article-54095075680275-optidev-add-on-free-trial-and-pricing.md",
+      "sha256": "6a05efd3a5015620f72b4653f74f28b76c02f645085d49361cbbf47bad2bf0b0"
+    },
+    "55416185869331": {
+      "filename": "article-55416185869331-broadcast-send-scheduled-snapshots-of-your-dashboards.md",
+      "sha256": "8de6560ad7c0a96d13c9038df2e15038ea951fc40718503d525ab0e62d0bd0ff"
+    },
+    "55416186918163": {
+      "filename": "article-55416186918163-how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
+      "sha256": "7eefa81fed810a98528e573f747985b3c9261fb949f807ae8544c6449122e37e"
+    },
+    "55447693635731": {
+      "filename": "article-55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
+      "sha256": "7de754cbb9940bbb493c237b13974f6c34811acb9a0e831f70b04832ce24cb05"
+    },
+    "55450681344915": {
+      "filename": "article-55450681344915-connect-sharepoint-news-to-optisigns-digital-signage.md",
+      "sha256": "eb81747dbad7df352567be7997a0941b84e23cb6e3e889423d7764780d9090d7"
+    },
+    "55640830295187": {
+      "filename": "article-55640830295187-using-the-japan-transit-app.md",
+      "sha256": "57db4ab6818029a6f2f551b2e9e146d61b7770c682fd8c9040ba213cf832c24a"
+    },
+    "55669121864979": {
+      "filename": "article-55669121864979-using-the-flight-schedule-app.md",
+      "sha256": "52cfee497537404e05cd78c123f034c46651213fed2d8efe3c35ce7469b4065a"
+    },
+    "55709616003219": {
+      "filename": "article-55709616003219-using-the-x-social-app-add-on.md",
+      "sha256": "e7c7ead9c4e7b1f0df6eb4fb5815e58de469603eae91066cdf3e78f0aa5172eb"
+    },
+    "55719322614803": {
+      "filename": "article-55719322614803-inbound-webhook-datasources-in-designer.md",
+      "sha256": "c8e20706be9284c614ca3859c18af652e9883dd0b8cb3e4c3e8d5a2ae865dcaa"
+    },
+    "55895814798739": {
+      "filename": "article-55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
+      "sha256": "43c4ab702bcb708a58182c0804d9da1ea0adb63a1cfb1d066177e86b3865d597"
+    },
+    "55906396437523": {
+      "filename": "article-55906396437523-how-to-use-the-weather-radar-app.md",
+      "sha256": "59eb91a72354d5183aa574d707b2eb22c242a470e464ca90f92722c24e2a2494"
+    },
+    "56493703696659": {
+      "filename": "article-56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
+      "sha256": "c3e577f6dc14810db19d9696036e61132f769c9568b01b1cdd94e1dc938dd556"
+    },
+    "56498363329683": {
+      "filename": "article-56498363329683-how-to-use-the-air-quality-index-app.md",
+      "sha256": "80a5215947c8f97ee90d8db1ecb50a1e199fc9affc3e0457336d74ebc0e6afb7"
+    },
+    "56498391179667": {
+      "filename": "article-56498391179667-how-to-use-the-eventbrite-events-app.md",
+      "sha256": "aa6842824bd729559d3ec8b3511e661121512120d7f262ae1e6d7b6438b5ae51"
+    },
+    "56987330525587": {
+      "filename": "article-56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
+      "sha256": "aa0c59b45e6c03d59a311bb11833c2b51f842ce30cdea54759252b7634702853"
+    },
+    "57645638683411": {
+      "filename": "article-57645638683411-the-new-designer-complete-feature-guide.md",
+      "sha256": "28ff643840306020de8460d937455ac58e20e7324c0adb34534af0c0e9afc8c3"
+    },
+    "57688527779219": {
+      "filename": "article-57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
+      "sha256": "b6af4222075f0609808b047b0cdd827b7a62ddd1048c8a14f0de15403836b229"
+    },
+    "57730354923923": {
+      "filename": "article-57730354923923-billing-purchase-orders-invoices-and-tax-exemption.md",
+      "sha256": "7eef4b7b8bdfe0cde17147a31bf54f759c82dac5a2e199ba48f84599edd19d93"
+    },
+    "57946980891027": {
+      "filename": "article-57946980891027-optisigns-meeting-viewer-for-zoom.md",
+      "sha256": "860069581ca1724f595762002858342ed0ea97ed2da25d0d54f85e440cc36689"
+    },
+    "58092679349907": {
+      "filename": "article-58092679349907-how-to-use-the-25live-app.md",
+      "sha256": "6863a633bd1329ae11b8ea21a575565cd5fa3d4b21cc5c48a312d2b948d97ff6"
+    },
+    "58353855836307": {
+      "filename": "article-58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+      "sha256": "fb0a9eacc5313310fa9440732694733e963e701c157aac7183357c6c2ae9fb5e"
     }
   }
 }
